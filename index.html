@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Industry Talk 1: Creative Thinking Report | SCST1133-2026-fall</title>
+    <style>
+        :root {
+            --bg-color: #f8fafc;
+            --card-bg: #ffffff;
+            --text-main: #0f172a;
+            --text-muted: #475569;
+            --accent: #2563eb;
+            --accent-hover: #1d4ed8;
+            --border-color: #e2e8f0;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 2rem 1rem;
+        }
+        .container {
+            max-width: 960px;
+            margin: 0 auto;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 2rem;
+            padding-bottom: 1.25rem;
+            border-bottom: 1px solid var(--border-color);
+        }
+        header h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            margin-bottom: 0.35rem;
+        }
+        header p {
+            color: var(--text-muted);
+            font-size: 0.95rem;
+        }
+        .viewer-card {
+            background: var(--card-bg);
+            border: 1px solid var(--border-color);
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+        }
+        .viewer-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 1.5rem;
+            background: #f1f5f9;
+            border-bottom: 1px solid var(--border-color);
+            flex-wrap: wrap;
+            gap: 0.75rem;
+        }
+        .doc-title {
+            font-weight: 600;
+            font-size: 1rem;
+        }
+        .actions {
+            display: flex;
+            gap: 0.75rem;
+        }
+        .btn {
+            display: inline-block;
+            padding: 0.45rem 0.9rem;
+            border-radius: 0.375rem;
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-decoration: none;
+            transition: background-color 0.2s;
+        }
+        .btn-primary {
+            background: var(--accent);
+            color: #ffffff;
+        }
+        .btn-primary:hover {
+            background: var(--accent-hover);
+        }
+        .btn-secondary {
+            background: #ffffff;
+            color: var(--text-main);
+            border: 1px solid var(--border-color);
+        }
+        .btn-secondary:hover {
+            background: #f8fafc;
+        }
+        .pdf-container {
+            width: 100%;
+            height: 80vh;
+            min-height: 600px;
+            background: #e2e8f0;
+        }
+        iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        footer {
+            text-align: center;
+            margin-top: 1.75rem;
+            font-size: 0.875rem;
+            color: var(--text-muted);
+        }
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Industry Talk 1: Creative Thinking Report</h1>
+            <p>SCST1133 (2026 Fall) — Section 3, Group 1</p>
+        </header>
+
+        <div class="viewer-card">
+            <div class="viewer-header">
+                <span class="doc-title">Industry Talk 1 Creative Thinking Report.pdf</span>
+                <div class="actions">
+                    <a href="Industry%20Talk%201%20Creative%20Thinking%20Report.pdf" target="_blank" rel="noopener" class="btn btn-secondary">Open in New Tab</a>
+                    <a href="Industry%20Talk%201%20Creative%20Thinking%20Report.pdf" download class="btn btn-primary">Download PDF</a>
+                </div>
+            </div>
+            <div class="pdf-container">
+                <iframe src="Industry%20Talk%201%20Creative%20Thinking%20Report.pdf" title="Industry Talk 1 Creative Thinking Report"></iframe>
+            </div>
+        </div>
+
+        <footer>
+            <p>Hosted on GitHub Pages · <a href="https://github.com/SCST1133-2026-fall/s3-g01" target="_blank" rel="noopener">View Repository on GitHub</a></p>
+        </footer>
+    </div>
+</body>
+</html>
